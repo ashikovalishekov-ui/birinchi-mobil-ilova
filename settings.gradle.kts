@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BirinchiMobilIlova"
+rootProject.name = "birinchi-mobil-ilova"
 include(":app")
